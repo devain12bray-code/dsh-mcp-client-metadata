@@ -1,0 +1,11 @@
+{
+  "client_id": "https://devain12bray-code.github.io/dsh-mcp-client-metadata/oauth-client-metadata.json",
+  "client_name": "DSH local harness (mcp-remote)",
+  "redirect_uris": [
+    "http://localhost:47823/oauth/callback",
+    "http://127.0.0.1:47823/oauth/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
